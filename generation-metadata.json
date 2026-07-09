@@ -1,0 +1,31 @@
+{
+  "generatedBy": "Local self-hosted model dynamic website generation",
+  "generatedAt": "2026-07-09T15:19:08.188Z",
+  "summary": "Rendered from Brand DNA, UX storyboard, layout blueprint, component selection, and motion plan. Design score: 10/10.",
+  "requiredFiles": [
+    "index.html",
+    "styles.css",
+    "script.js"
+  ],
+  "generationDebug": {
+    "model_used": "component-renderer",
+    "model_base_url": null,
+    "plan_generated_at": "2026-07-09T15:19:08.180Z",
+    "design_seed": "ef27b983922c4523",
+    "selected_site_type": "personal portfolio",
+    "selected_visual_language": "Architectural glass grid",
+    "selected_layout_strategy": "local_business_service_site",
+    "fallback_used": false,
+    "quality_score": {
+      "brand_fit": 10,
+      "visual_quality": 10,
+      "originality": 10,
+      "content_synthesis": 10,
+      "asset_usage": 10,
+      "cta_quality": 10,
+      "privacy_safety": 10,
+      "template_similarity": 0
+    },
+    "validation_failures": []
+  }
+}

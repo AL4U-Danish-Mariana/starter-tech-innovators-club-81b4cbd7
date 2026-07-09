@@ -1,0 +1,637 @@
+{
+  "site_name": "Tech Innovators Club",
+  "site_type": "personal portfolio",
+  "primary_audience": "recruiters, employers, collaborators, and professional contacts",
+  "primary_conversion_goal": "view projects and make contact",
+  "audience": "",
+  "business_goal": "Prioritize education, projects, coursework, leadership, internships, technical skills, early-career potential, and recruiter-friendly proof.",
+  "brand_voice": "",
+  "semantic_profile": {
+    "identity": "DANISH NADAR",
+    "profession": "",
+    "story": "DANISH NADAR",
+    "differentiator": "● Built and deployed a full-stack AI web application MVP in one week through rapid prototyping, agile iteration, and"
+  },
+  "hero_strategy": {
+    "title": "Tech Innovators Club",
+    "role": "",
+    "subtitle": "DANISH NADAR",
+    "value_proposition": "● Built and deployed a full-stack AI web application MVP in one week through rapid prototyping, agile iteration, and",
+    "primary_cta": "View Projects",
+    "secondary_cta": "Connect on LinkedIn",
+    "hero_image_choice": "Use the strongest professional portrait or brand image from uploaded assets."
+  },
+  "design_direction": {
+    "color_palette": {
+      "color1": "#CD1313",
+      "color2": "#4D88FE"
+    },
+    "typography": "Modern, readable, polished sans-serif typography with strong hierarchy.",
+    "layout_style": "portfolio hero, bento about, featured projects, timeline, skills, credentials, gallery, contact panel",
+    "button_style": "premium pill/card CTAs with icons, hover states, active states, and visible focus states",
+    "card_style": "polished cards with meaningful content roles, not raw extracted fact cards",
+    "section_rhythm": "hero, narrative, work/services, proof/credentials, visual story, contact"
+  },
+  "narrative_strategy": {
+    "core_story": "DANISH NADAR",
+    "credibility_path": "Use projects, leadership, education, and accomplishments before contact details.",
+    "visitor_takeaway": "Prioritize education, projects, coursework, leadership, internships, technical skills, early-career potential, and recruiter-friendly proof."
+  },
+  "content_map": {
+    "hero": [
+      "DANISH NADAR",
+      "AI Engineer and Full-Stack Developer focused on designing, developing, and maintaining scalable web applications, backend"
+    ],
+    "about": [
+      "DANISH NADAR",
+      "AI Engineer and Full-Stack Developer focused on designing, developing, and maintaining scalable web applications, backend",
+      "services, and AI-powered software solutions.",
+      "Hands-on experience with React, JavaScript/TypeScript, Python, REST APIs,",
+      "databases, cloud deployment, testing, debugging, and rapid product development across startup, education, robotics, and"
+    ],
+    "projects": [
+      "● Built and deployed a full"
+    ],
+    "experience": [
+      "AI Engineer and Full-Stack Developer focused on designing, developing, and maintaining scalable web applications, backend",
+      "Hands-on experience with React, JavaScript/TypeScript, Python, REST APIs,",
+      "WORK EXPERIENCE",
+      "Machine Learning Engineer – Grupo Eloria",
+      "● Worked with the CTO to evaluate scalable AI architecture, AWS infrastructure, backend services, and data-flow feasibility."
+    ],
+    "education": [],
+    "skills": [
+      "AI Engineer and Full-Stack Developer focused on designing, developing, and maintaining scalable web applications, backend",
+      "services, and AI-powered software solutions.",
+      "Hands-on experience with React, JavaScript/TypeScript, Python, REST APIs,",
+      "databases, cloud deployment, testing, debugging, and rapid product development across startup, education, robotics, and",
+      "security environments.",
+      "Programming & Web: Python, JavaScript, TypeScript, React.js, HTML, CSS, Node.js, Java, SQL, REST APIs, JSON, Full-Stack Dev.",
+      "Databases & Cloud: PostgreSQL, MySQL, MongoDB, Supabase, Vercel, AWS Services, Azure AI Foundry, Docker, Database Design",
+      "AI/ML: LLMs, prompt/context engineering, Groq, Ollama, Hugging Face, PyTorch, TensorFlow, Scikit-Learn, NLP, computer vision",
+      "AI-assisted debugging, code generation, rapid prototyping, and workflow automation.",
+      "Machine Learning Engineer – Grupo Eloria"
+    ],
+    "leadership": [],
+    "achievements": [],
+    "contact": [
+      "danish.t.nadar@gmail.com"
+    ]
+  },
+  "image_strategy": {
+    "uploaded_asset_count": 7,
+    "minimum_asset_usage_ratio": 0.8,
+    "assets": [
+      {
+        "field": "headshot",
+        "src": "assets/headshot.jpg",
+        "originalName": "DN-Professional-Photo-Icon-BRIGHTENED.jpg",
+        "mimetype": "image/jpeg",
+        "semantic_type": "professional_portrait",
+        "recommended_placement": "hero/about visual"
+      },
+      {
+        "field": "logo",
+        "src": "assets/logo.png",
+        "originalName": "dn-logo.png",
+        "mimetype": "image/png",
+        "semantic_type": "logo_or_brand_asset",
+        "recommended_placement": "brand mark or visual anchor"
+      },
+      {
+        "field": "gallery",
+        "src": "assets/gallery-1.jpg",
+        "originalName": "ecocar-autonomy.jpg",
+        "mimetype": "image/jpeg",
+        "semantic_type": "supporting_gallery_image",
+        "recommended_placement": "gallery or section accent"
+      },
+      {
+        "field": "gallery",
+        "src": "assets/gallery-2.jpg",
+        "originalName": "intelligent-systems-safer-roads.jpg",
+        "mimetype": "image/jpeg",
+        "semantic_type": "supporting_gallery_image",
+        "recommended_placement": "gallery or section accent"
+      },
+      {
+        "field": "gallery",
+        "src": "assets/gallery-3.jpg",
+        "originalName": "itr-leadership.jpg",
+        "mimetype": "image/jpeg",
+        "semantic_type": "supporting_gallery_image",
+        "recommended_placement": "gallery or section accent"
+      },
+      {
+        "field": "gallery",
+        "src": "assets/gallery-4.jpg",
+        "originalName": "officepro-internship.jpg",
+        "mimetype": "image/jpeg",
+        "semantic_type": "supporting_gallery_image",
+        "recommended_placement": "gallery or section accent"
+      },
+      {
+        "field": "gallery",
+        "src": "assets/gallery-5.jpg",
+        "originalName": "starkhacks-observ-e-win.jpg",
+        "mimetype": "image/jpeg",
+        "semantic_type": "supporting_gallery_image",
+        "recommended_placement": "gallery or section accent"
+      }
+    ],
+    "placement_rules": [
+      "Use professional portraits in the hero/about area when available.",
+      "Use logos and brand marks as brand anchors, never as blurry generic placeholders.",
+      "Use certificates in an achievements/gallery context, not as generic marketing cards.",
+      "Use project, robotics, conference, screenshot, and media assets near the matching story section.",
+      "If an image is privacy-sensitive or irrelevant, omit it only when the quality validator can explain why."
+    ],
+    "customer_visual_direction": ""
+  },
+  "site_archetype": {
+    "id": "local_business_service_site",
+    "directive": "Local/small business site: service-first hero with a clear offer, trust badges/differentiators near the top, service cards, proof/testimonial content if grounded, and a direct quote/contact call to action. Warm, trustworthy, conversion-focused.",
+    "skin": {
+      "base": "warm",
+      "heroStyle": "split-portrait",
+      "cardStyle": "bordered-minimal",
+      "accentTreatment": "flat"
+    }
+  },
+  "design_seed": "ef27b983922c4523",
+  "brand_dna": {
+    "personality": [
+      "professional",
+      "friendly",
+      "credible",
+      "polished",
+      "modern"
+    ],
+    "color_direction": "Use #CD1313 and #4D88FE as the signature palette with premium neutral space.",
+    "typography": "Large confident display type, compact supporting labels, readable body copy.",
+    "spacing_philosophy": "Generous breathing room with dense, intentional cards only where useful.",
+    "animation_philosophy": "Tasteful scroll reveals, hover depth, and restrained motion that clarifies hierarchy.",
+    "photography_philosophy": "Images are storytelling devices placed near the concept they support.",
+    "shape_language": "Crisp cards, pill CTAs, layered panels, subtle glass depth.",
+    "interaction_philosophy": "Every action is a premium button; every hover state communicates affordance."
+  },
+  "visual_language": {
+    "name": "Architectural glass grid",
+    "archetype": "local_business_service_site",
+    "rationale": "Local/small business site: service-first hero with a clear offer, trust badges/differentiators near the top, service cards, proof/testimonial content if grounded, and a direct quote/contact call to action. Warm, trustworthy, conversion-focused."
+  },
+  "ux_storyboard": [
+    "identity-first hero with clear memory hook",
+    "personal narrative and engineering focus",
+    "featured work as evidence of capability",
+    "experience, stack, and achievements build credibility",
+    "media reinforces the story instead of decorating it",
+    "premium contact panel closes with clear next actions"
+  ],
+  "layout_blueprint": {
+    "layout_style": "media-first-showcase",
+    "section_rhythm": "premium-hero -> featured-project-bento -> project-spotlight-cards -> conversion-service-cards -> experience-timeline -> skill-constellation -> intentional-media-gallery -> premium-contact-cta-panel",
+    "variation_seed": "37630485fa5d"
+  },
+  "component_selection": [
+    "premium-hero",
+    "featured-project-bento",
+    "project-spotlight-cards",
+    "conversion-service-cards",
+    "experience-timeline",
+    "skill-constellation",
+    "intentional-media-gallery",
+    "premium-contact-cta-panel"
+  ],
+  "motion_plan": [
+    "intersection-observer reveals",
+    "button hover lift",
+    "card depth on hover",
+    "active navigation tracking",
+    "gallery hover focus"
+  ],
+  "design_critique": {
+    "target_score": 9,
+    "template_resemblance_max": 2,
+    "must_regenerate_below": 9
+  },
+  "source_facts": [
+    {
+      "fact": "DANISH NADAR",
+      "evidence_excerpt": "DANISH NADAR"
+    },
+    {
+      "fact": "AI Engineer and Full-Stack Developer focused on designing, developing, and maintaining scalable web applications, backend",
+      "evidence_excerpt": "AI Engineer and Full-Stack Developer focused on designing, developing, and maintaining scalable web applications, backend"
+    },
+    {
+      "fact": "services, and AI-powered software solutions.",
+      "evidence_excerpt": "services, and AI-powered software solutions."
+    },
+    {
+      "fact": "Hands-on experience with React, JavaScript/TypeScript, Python, REST APIs,",
+      "evidence_excerpt": "Hands-on experience with React, JavaScript/TypeScript, Python, REST APIs,"
+    },
+    {
+      "fact": "databases, cloud deployment, testing, debugging, and rapid product development across startup, education, robotics, and",
+      "evidence_excerpt": "databases, cloud deployment, testing, debugging, and rapid product development across startup, education, robotics, and"
+    },
+    {
+      "fact": "security environments.",
+      "evidence_excerpt": "security environments."
+    },
+    {
+      "fact": "Programming & Web: Python, JavaScript, TypeScript, React.js, HTML, CSS, Node.js, Java, SQL, REST APIs, JSON, Full-Stack Dev.",
+      "evidence_excerpt": "Programming & Web: Python, JavaScript, TypeScript, React.js, HTML, CSS, Node.js, Java, SQL, REST APIs, JSON, Full-Stack Dev."
+    },
+    {
+      "fact": "Databases & Cloud: PostgreSQL, MySQL, MongoDB, Supabase, Vercel, AWS Services, Azure AI Foundry, Docker, Database Design",
+      "evidence_excerpt": "Databases & Cloud: PostgreSQL, MySQL, MongoDB, Supabase, Vercel, AWS Services, Azure AI Foundry, Docker, Database Design"
+    },
+    {
+      "fact": "AI/ML: LLMs, prompt/context engineering, Groq, Ollama, Hugging Face, PyTorch, TensorFlow, Scikit-Learn, NLP, computer vision",
+      "evidence_excerpt": "AI/ML: LLMs, prompt/context engineering, Groq, Ollama, Hugging Face, PyTorch, TensorFlow, Scikit-Learn, NLP, computer vision"
+    },
+    {
+      "fact": "LLM & Development Tools: ChatGPT, Claude, GitHub Copilot, Cursor, Lovable, Groq, Ollama, prompt/context engineering,",
+      "evidence_excerpt": "LLM & Development Tools: ChatGPT, Claude, GitHub Copilot, Cursor, Lovable, Groq, Ollama, prompt/context engineering,"
+    },
+    {
+      "fact": "AI-assisted debugging, code generation, rapid prototyping, and workflow automation.",
+      "evidence_excerpt": "AI-assisted debugging, code generation, rapid prototyping, and workflow automation."
+    },
+    {
+      "fact": "Product & Collaboration: Cross-functional collaboration, technical communication, ambiguity and stakeholder management.",
+      "evidence_excerpt": "Product & Collaboration: Cross-functional collaboration, technical communication, ambiguity and stakeholder management."
+    },
+    {
+      "fact": "Frontend Frameworks: Next.js, Responsive Design, Component-Based Architecture, Client-Side Routing, API-Driven Interfaces",
+      "evidence_excerpt": "Frontend Frameworks: Next.js, Responsive Design, Component-Based Architecture, Client-Side Routing, API-Driven Interfaces"
+    },
+    {
+      "fact": "WORK EXPERIENCE",
+      "evidence_excerpt": "WORK EXPERIENCE"
+    },
+    {
+      "fact": "Machine Learning Engineer – Grupo Eloria",
+      "evidence_excerpt": "Machine Learning Engineer – Grupo Eloria"
+    },
+    {
+      "fact": "● Built and deployed a full-stack AI web application MVP in one week through rapid prototyping, agile iteration, and",
+      "evidence_excerpt": "● Built and deployed a full-stack AI web application MVP in one week through rapid prototyping, agile iteration, and"
+    },
+    {
+      "fact": "feedback-driven development.",
+      "evidence_excerpt": "feedback-driven development."
+    },
+    {
+      "fact": "● Worked with the CTO to evaluate scalable AI architecture, AWS infrastructure, backend services, and data-flow feasibility.",
+      "evidence_excerpt": "● Worked with the CTO to evaluate scalable AI architecture, AWS infrastructure, backend services, and data-flow feasibility."
+    }
+  ],
+  "must_include_facts": [
+    "DANISH NADAR",
+    "AI Engineer and Full-Stack Developer focused on designing, developing, and maintaining scalable web applications, backend",
+    "services, and AI-powered software solutions.",
+    "Hands-on experience with React, JavaScript/TypeScript, Python, REST APIs,",
+    "databases, cloud deployment, testing, debugging, and rapid product development across startup, education, robotics, and",
+    "security environments.",
+    "Programming & Web: Python, JavaScript, TypeScript, React.js, HTML, CSS, Node.js, Java, SQL, REST APIs, JSON, Full-Stack Dev.",
+    "Databases & Cloud: PostgreSQL, MySQL, MongoDB, Supabase, Vercel, AWS Services, Azure AI Foundry, Docker, Database Design",
+    "AI/ML: LLMs, prompt/context engineering, Groq, Ollama, Hugging Face, PyTorch, TensorFlow, Scikit-Learn, NLP, computer vision",
+    "LLM & Development Tools: ChatGPT, Claude, GitHub Copilot, Cursor, Lovable, Groq, Ollama, prompt/context engineering,",
+    "AI-assisted debugging, code generation, rapid prototyping, and workflow automation.",
+    "Product & Collaboration: Cross-functional collaboration, technical communication, ambiguity and stakeholder management.",
+    "Frontend Frameworks: Next.js, Responsive Design, Component-Based Architecture, Client-Side Routing, API-Driven Interfaces",
+    "WORK EXPERIENCE",
+    "Machine Learning Engineer – Grupo Eloria",
+    "● Built and deployed a full-stack AI web application MVP in one week through rapid prototyping, agile iteration, and",
+    "feedback-driven development.",
+    "● Worked with the CTO to evaluate scalable AI architecture, AWS infrastructure, backend services, and data-flow feasibility."
+  ],
+  "project_cards": [
+    {
+      "title": "● Built and deployed a full",
+      "description": "● Built and deployed a full-stack AI web application MVP in one week through rapid prototyping, agile iteration, and",
+      "details": [
+        "● Built and deployed a full-stack AI web application MVP in one week through rapid prototyping, agile iteration, and"
+      ],
+      "evidence_excerpt": "● Built and deployed a full-stack AI web application MVP in one week through rapid prototyping, agile iteration, and"
+    }
+  ],
+  "service_cards": [
+    {
+      "title": "services, and AI",
+      "description": "services, and AI-powered software solutions.",
+      "details": [
+        "services, and AI-powered software solutions."
+      ],
+      "evidence_excerpt": "services, and AI-powered software solutions."
+    },
+    {
+      "title": "databases, cloud deployment, testing, debugging, and rapid product development across star",
+      "description": "databases, cloud deployment, testing, debugging, and rapid product development across startup, education, robotics, and",
+      "details": [
+        "databases, cloud deployment, testing, debugging, and rapid product development across startup, education, robotics, and"
+      ],
+      "evidence_excerpt": "databases, cloud deployment, testing, debugging, and rapid product development across startup, education, robotics, and"
+    },
+    {
+      "title": "Databases & Cloud",
+      "description": "Databases & Cloud: PostgreSQL, MySQL, MongoDB, Supabase, Vercel, AWS Services, Azure AI Foundry, Docker, Database Design",
+      "details": [
+        "Databases & Cloud: PostgreSQL, MySQL, MongoDB, Supabase, Vercel, AWS Services, Azure AI Foundry, Docker, Database Design"
+      ],
+      "evidence_excerpt": "Databases & Cloud: PostgreSQL, MySQL, MongoDB, Supabase, Vercel, AWS Services, Azure AI Foundry, Docker, Database Design"
+    },
+    {
+      "title": "Product & Collaboration",
+      "description": "Product & Collaboration: Cross-functional collaboration, technical communication, ambiguity and stakeholder management.",
+      "details": [
+        "Product & Collaboration: Cross-functional collaboration, technical communication, ambiguity and stakeholder management."
+      ],
+      "evidence_excerpt": "Product & Collaboration: Cross-functional collaboration, technical communication, ambiguity and stakeholder management."
+    },
+    {
+      "title": "Frontend Frameworks",
+      "description": "Frontend Frameworks: Next.js, Responsive Design, Component-Based Architecture, Client-Side Routing, API-Driven Interfaces",
+      "details": [
+        "Frontend Frameworks: Next.js, Responsive Design, Component-Based Architecture, Client-Side Routing, API-Driven Interfaces"
+      ],
+      "evidence_excerpt": "Frontend Frameworks: Next.js, Responsive Design, Component-Based Architecture, Client-Side Routing, API-Driven Interfaces"
+    },
+    {
+      "title": "● Worked with the CTO to evaluate scalable AI architecture, AWS infrastructure, backend se",
+      "description": "● Worked with the CTO to evaluate scalable AI architecture, AWS infrastructure, backend services, and data-flow feasibility.",
+      "details": [
+        "● Worked with the CTO to evaluate scalable AI architecture, AWS infrastructure, backend services, and data-flow feasibility."
+      ],
+      "evidence_excerpt": "● Worked with the CTO to evaluate scalable AI architecture, AWS infrastructure, backend services, and data-flow feasibility."
+    }
+  ],
+  "audience_segments": [
+    {
+      "title": "Frontend Frameworks",
+      "description": "Frontend Frameworks: Next.js, Responsive Design, Component-Based Architecture, Client-Side Routing, API-Driven Interfaces",
+      "details": [
+        "Frontend Frameworks: Next.js, Responsive Design, Component-Based Architecture, Client-Side Routing, API-Driven Interfaces"
+      ],
+      "evidence_excerpt": "Frontend Frameworks: Next.js, Responsive Design, Component-Based Architecture, Client-Side Routing, API-Driven Interfaces"
+    }
+  ],
+  "differentiators": [
+    {
+      "title": "● Built and deployed a full",
+      "description": "● Built and deployed a full-stack AI web application MVP in one week through rapid prototyping, agile iteration, and",
+      "details": [
+        "● Built and deployed a full-stack AI web application MVP in one week through rapid prototyping, agile iteration, and"
+      ],
+      "evidence_excerpt": "● Built and deployed a full-stack AI web application MVP in one week through rapid prototyping, agile iteration, and"
+    }
+  ],
+  "faq_items": [],
+  "do_not_include": [
+    "Do not include phone.",
+    "Do not include location.",
+    "Do not invent names, employers, headlines, taglines, summaries, skills, locations, services, education, experience, metrics, or contact details."
+  ],
+  "generation_instructions": {
+    "selected_purpose": {
+      "key": "student",
+      "label": "Student / internship portfolio",
+      "guidance": "Prioritize education, projects, coursework, leadership, internships, technical skills, early-career potential, and recruiter-friendly proof."
+    },
+    "visual_style": {
+      "key": "technical",
+      "guidance": "Use a technical portfolio feel: systems, projects, proof points, diagrams/visual blocks, precise language, and strong color accents."
+    },
+    "customer_design_direction": "I want nice and stylized buttons. The site must look advanced, techy, and visually appealing.",
+    "selected_colors": {
+      "color1": "#CD1313",
+      "color2": "#4D88FE"
+    },
+    "privacy": {
+      "exclusions": [
+        "phone",
+        "location"
+      ],
+      "notes": ""
+    },
+    "assets": {
+      "headshot": [
+        {
+          "field": "headshot",
+          "src": "assets/headshot.jpg",
+          "originalName": "DN-Professional-Photo-Icon-BRIGHTENED.jpg",
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "logo": [
+        {
+          "field": "logo",
+          "src": "assets/logo.png",
+          "originalName": "dn-logo.png",
+          "mimetype": "image/png"
+        }
+      ],
+      "gallery": [
+        {
+          "field": "gallery",
+          "src": "assets/gallery-1.jpg",
+          "originalName": "ecocar-autonomy.jpg",
+          "mimetype": "image/jpeg"
+        },
+        {
+          "field": "gallery",
+          "src": "assets/gallery-2.jpg",
+          "originalName": "intelligent-systems-safer-roads.jpg",
+          "mimetype": "image/jpeg"
+        },
+        {
+          "field": "gallery",
+          "src": "assets/gallery-3.jpg",
+          "originalName": "itr-leadership.jpg",
+          "mimetype": "image/jpeg"
+        },
+        {
+          "field": "gallery",
+          "src": "assets/gallery-4.jpg",
+          "originalName": "officepro-internship.jpg",
+          "mimetype": "image/jpeg"
+        },
+        {
+          "field": "gallery",
+          "src": "assets/gallery-5.jpg",
+          "originalName": "starkhacks-observ-e-win.jpg",
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "resume": [
+        {
+          "field": "resume",
+          "src": "assets/resume.pdf",
+          "originalName": "Danish-Nadar_AI-Engineer-Resume_06-09-26 (1).pdf",
+          "mimetype": "application/pdf"
+        }
+      ]
+    }
+  },
+  "colors": {
+    "color1": "#CD1313",
+    "color2": "#4D88FE"
+  },
+  "privacy": {
+    "exclusions": [
+      "phone",
+      "location"
+    ],
+    "notes": ""
+  },
+  "assets": {
+    "headshot": [
+      {
+        "field": "headshot",
+        "src": "assets/headshot.jpg",
+        "originalName": "DN-Professional-Photo-Icon-BRIGHTENED.jpg",
+        "mimetype": "image/jpeg"
+      }
+    ],
+    "logo": [
+      {
+        "field": "logo",
+        "src": "assets/logo.png",
+        "originalName": "dn-logo.png",
+        "mimetype": "image/png"
+      }
+    ],
+    "gallery": [
+      {
+        "field": "gallery",
+        "src": "assets/gallery-1.jpg",
+        "originalName": "ecocar-autonomy.jpg",
+        "mimetype": "image/jpeg"
+      },
+      {
+        "field": "gallery",
+        "src": "assets/gallery-2.jpg",
+        "originalName": "intelligent-systems-safer-roads.jpg",
+        "mimetype": "image/jpeg"
+      },
+      {
+        "field": "gallery",
+        "src": "assets/gallery-3.jpg",
+        "originalName": "itr-leadership.jpg",
+        "mimetype": "image/jpeg"
+      },
+      {
+        "field": "gallery",
+        "src": "assets/gallery-4.jpg",
+        "originalName": "officepro-internship.jpg",
+        "mimetype": "image/jpeg"
+      },
+      {
+        "field": "gallery",
+        "src": "assets/gallery-5.jpg",
+        "originalName": "starkhacks-observ-e-win.jpg",
+        "mimetype": "image/jpeg"
+      }
+    ],
+    "resume": [
+      {
+        "field": "resume",
+        "src": "assets/resume.pdf",
+        "originalName": "Danish-Nadar_AI-Engineer-Resume_06-09-26 (1).pdf",
+        "mimetype": "application/pdf"
+      }
+    ]
+  },
+  "workflow": {
+    "purpose_key": "student",
+    "purpose_label": "Student / internship portfolio",
+    "visual_style": "technical"
+  },
+  "visual_direction": "Use a technical portfolio feel: systems, projects, proof points, diagrams/visual blocks, precise language, and strong color accents.",
+  "color_strategy": "Use #CD1313 and #4D88FE as the main color direction.",
+  "pages_or_sections": [
+    {
+      "id": "hero",
+      "label": "Hero",
+      "purpose": "Create a clear first impression from the approved source material.",
+      "content_notes": [
+        "DANISH NADAR",
+        "AI Engineer and Full-Stack Developer focused on designing, developing, and maintaining scalable web applications, backend"
+      ]
+    },
+    {
+      "id": "about",
+      "label": "About Tech",
+      "purpose": "Turn the strongest provided facts into a natural website narrative without adding unsupported details.",
+      "content_notes": [
+        "DANISH NADAR",
+        "AI Engineer and Full-Stack Developer focused on designing, developing, and maintaining scalable web applications, backend",
+        "services, and AI-powered software solutions.",
+        "Hands-on experience with React, JavaScript/TypeScript, Python, REST APIs,",
+        "databases, cloud deployment, testing, debugging, and rapid product development across startup, education, robotics, and",
+        "security environments."
+      ]
+    },
+    {
+      "id": "projects",
+      "label": "Projects",
+      "purpose": "Present every source-supported project as useful visitor-facing cards.",
+      "content_notes": [
+        "● Built and deployed a full-stack AI web application MVP in one week through rapid prototyping, agile iteration, and"
+      ]
+    },
+    {
+      "id": "services",
+      "label": "Services",
+      "purpose": "Show source-supported offers, products, packages, or services clearly.",
+      "content_notes": [
+        "services, and AI-powered software solutions.",
+        "databases, cloud deployment, testing, debugging, and rapid product development across startup, education, robotics, and",
+        "Databases & Cloud: PostgreSQL, MySQL, MongoDB, Supabase, Vercel, AWS Services, Azure AI Foundry, Docker, Database Design",
+        "Product & Collaboration: Cross-functional collaboration, technical communication, ambiguity and stakeholder management.",
+        "Frontend Frameworks: Next.js, Responsive Design, Component-Based Architecture, Client-Side Routing, API-Driven Interfaces",
+        "● Worked with the CTO to evaluate scalable AI architecture, AWS infrastructure, backend services, and data-flow feasibility."
+      ]
+    },
+    {
+      "id": "proof",
+      "label": "Credibility",
+      "purpose": "Make concrete evidence easy to scan without treating contact details or standalone certificates as marketing proof.",
+      "content_notes": [
+        "● Built and deployed a full-stack AI web application MVP in one week through rapid prototyping, agile iteration, and",
+        "Programming & Web: Python, JavaScript, TypeScript, React.js, HTML, CSS, Node.js, Java, SQL, REST APIs, JSON, Full-Stack Dev.",
+        "Databases & Cloud: PostgreSQL, MySQL, MongoDB, Supabase, Vercel, AWS Services, Azure AI Foundry, Docker, Database Design",
+        "AI/ML: LLMs, prompt/context engineering, Groq, Ollama, Hugging Face, PyTorch, TensorFlow, Scikit-Learn, NLP, computer vision",
+        "LLM & Development Tools: ChatGPT, Claude, GitHub Copilot, Cursor, Lovable, Groq, Ollama, prompt/context engineering,",
+        "AI-assisted debugging, code generation, rapid prototyping, and workflow automation.",
+        "Product & Collaboration: Cross-functional collaboration, technical communication, ambiguity and stakeholder management.",
+        "Frontend Frameworks: Next.js, Responsive Design, Component-Based Architecture, Client-Side Routing, API-Driven Interfaces",
+        "WORK EXPERIENCE"
+      ]
+    },
+    {
+      "id": "contact",
+      "label": "Connect",
+      "purpose": "Give the visitor a privacy-safe next step using only non-excluded contact details when available.",
+      "content_notes": [
+        "danish.t.nadar@gmail.com"
+      ]
+    }
+  ],
+  "calls_to_action": [],
+  "seo": {
+    "title": "Tech Innovators Club",
+    "description": "DANISH NADAR"
+  },
+  "contact": {
+    "email": "danish.t.nadar@gmail.com",
+    "phone": "",
+    "location": "",
+    "linkedin": "https://www.linkedin.com/in/danish-nadar",
+    "github": "",
+    "portfolio": ""
+  }
+}
